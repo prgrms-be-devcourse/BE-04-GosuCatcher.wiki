@@ -3,7 +3,7 @@
 ## Prefix
 - `main` : delveop 브랜치에서 모든 작업이 완료된 작업물이 저장되는 공간 
 - `develop` : default 브랜치로써, feature 브랜치에서 구현된 기능들이 merge될 브랜치 (스프린트 종료 및 회고 시점에 feature → develop merge)
-  - 급하게 해결해야하는 버그,기능의 경우 해당 브랜치에 prefix로 hotfix: XXX로 바로 올립니다.
+  - 급하게 해결 해야하는 버그 및 기능의 경우 해당 브랜치에 prefix로 hotfix: XXX로 바로 올립니다.
 - `feature` : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발합니다.
 
 ```
@@ -31,6 +31,8 @@ docs : 문서 수정
 style : 스타일 관련 기능 (코드 포맷팅, 세미콜론 누락, 코드 자체의 변경이 없는 경우)
 
 refactor : 코드 리팩토링
+
+hotfix : 바로 수정되어야 하는 기능 및 버그 해결시
 
 test : 테스트 관련 코드
 ```
