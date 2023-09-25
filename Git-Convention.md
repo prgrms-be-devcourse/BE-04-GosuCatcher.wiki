@@ -1,9 +1,10 @@
 # Git Convention
 ## 브랜치명과 PR 제목에 jira 티켓번호을 일치시킵니다
 ## Prefix
-- main : delveop 브랜치에서 모든 작업이 완료된 작업물이 저장되는 공간 
-- develop : default 브랜치로써, feature 브랜치에서 구현된 기능들이 merge될 브랜치 (스프린트 종료 및 회고 시점에 feature → develop merge)
-- feature : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발합니다.
+- `main` : delveop 브랜치에서 모든 작업이 완료된 작업물이 저장되는 공간 
+- `develop` : default 브랜치로써, feature 브랜치에서 구현된 기능들이 merge될 브랜치 (스프린트 종료 및 회고 시점에 feature → develop merge)
+  - 급하게 해결해야하는 버그,기능의 경우 해당 브랜치에 prefix로 hotfix: XXX로 바로 올립니다.
+- `feature` : 기능을 개발하는 브랜치, 이슈별/작업별로 브랜치를 생성하여 기능을 개발합니다.
 
 ```
 💡 <Prefix>/<Jira-이슈번호>
